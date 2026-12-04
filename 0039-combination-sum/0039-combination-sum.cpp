@@ -1,26 +1,26 @@
 class Solution {
 public:
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
-        vector<vector<int>>ans;
-        vector<int>op;
+        vector<vector<int>>ans; 
+        vector<int>list; 
 
-        solve(ans, 0, candidates, target, op); 
-
-        return ans;
+        helper(0, candidates, target, list, ans); 
+        return ans; 
     }
 
-    void solve(vector<vector<int>>&ans, int index,vector<int>& candidates, int target, vector<int>&op){
+    void helper(int index, vector<int>& candidates, int target, vector<int>list, vector<vector<int>>&ans){
         if(target==0){
-            ans.push_back(op); 
+            ans.push_back(list); 
             return; 
         }
 
-        if(target<0 || index==candidates.size()) return;
+        if(index==candidates.size()) return; 
 
-        op.push_back(candidates[index]);
-        solve(ans, index, candidates, target-candidates[index], op); 
-
-        op.pop_back(); 
-        solve(ans, index+1, candidates, target, op); 
+        if(candidates[index]<=target){
+            list.push_back(candidates[index]); 
+            helper(index, candidates, target-candidates[index], list, ans); 
+            list.pop_back(); 
+        }
+        helper(index+1, candidates, target, list, ans); 
     }
 };
