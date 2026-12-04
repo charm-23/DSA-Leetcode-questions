@@ -1,41 +1,41 @@
 class Solution {
 public:
     vector<vector<string>> partition(string s) {
+        // s="a a b"
+        //   0 1 2 
         vector<vector<string>>ans; 
-        vector<string>res; 
-        helper(s,0, res, ans); 
+        vector<string>list; 
+
+        helper(0, s, ans, list); 
+
         return ans; 
     }
 
-    void helper(string s, int index, vector<string>&res, vector<vector<string>>&ans){ 
-        if(index==s.length()){
-            ans.push_back(res); 
+    void helper(int startindex, string s, vector<vector<string>>&ans, vector<string>list){
+        if(startindex==s.size()){
+            ans.push_back(list); 
             return; 
         }
-        
-        string n=""; 
-        for(int i=index; i<s.length(); i++){
-            n+=s[i];
-            int high=n.size()-1; 
-            if(isPalindrome(n,0,high)){
-                res.push_back(n); 
 
-                helper(s, i+1, res, ans); 
-
-                res.pop_back();
+        for(int lastindex= startindex; lastindex<s.size(); lastindex++){
+            string str= s.substr(startindex, lastindex-startindex+1); 
+            if(ispalindrome(str)){
+                list.push_back(str); 
+                helper(lastindex+1, s, ans, list); 
+                list.pop_back(); //important; 
             }
         }
     }
 
-    bool isPalindrome(string s, int low, int high){
-        if(low>high) return true; 
+    bool ispalindrome(string s){
+        int start=0; int end= s.size()-1; 
 
-        if(s[low]==s[high]){
-            return isPalindrome(s, low+1, high-1); 
+        while(start<end){
+            if(s[start]!=s[end]) return false; 
+            start++; end--; 
         }
-        
-        else{
-            return false; 
-        }
+
+        return true; 
     }
+
 };
