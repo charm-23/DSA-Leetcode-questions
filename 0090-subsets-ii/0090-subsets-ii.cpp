@@ -2,30 +2,28 @@ class Solution {
 public:
     vector<vector<int>> subsetsWithDup(vector<int>& nums) {
         sort(nums.begin(), nums.end()); 
-        vector<vector<int>>ans;
-        vector<int>op; 
-        solve(nums,0, ans, op); 
+        vector<vector<int>>ans; 
+        vector<int>list; 
+        ans.push_back({}); 
+
+        helper(0, nums, ans, list); 
+
         return ans; 
     }
 
-    void solve(vector<int>& nums, int index, vector<vector<int>>&ans, vector<int>&op){
-        if(index==nums.size()){
-            ans.push_back(op); 
-            return;
-        }
+    void helper(int index, vector<int>& nums, vector<vector<int>>&ans, vector<int>list){
+        if(index==nums.size()) return; 
 
-        op.push_back(nums[index]); 
+        //take
+        list.push_back(nums[index]); 
+        ans.push_back(list); 
+        helper(index+1, nums, ans, list); 
 
-        solve(nums, index+1, ans, op); 
-       
-        op.pop_back(); 
+        //nottake
+        int next=index+1; 
+        while(next<nums.size() && nums[next]==nums[next-1]) next++; 
 
-        int i= index+1;
-        while(i<nums.size() && nums[index]==nums[i]){
-            i++; 
-        }
-
-        solve(nums, i, ans, op); 
+        list.pop_back(); 
+        helper(next,nums, ans, list); 
     }
-
 };
