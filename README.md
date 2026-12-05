@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0139-word-break) |
+| [0160-intersection-of-two-linked-lists](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0205-isomorphic-strings) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0143-reorder-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0143-reorder-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0202-happy-number) |
@@ -853,6 +855,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0061-rotate-list) |
 | [0143-reorder-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0143-reorder-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0355-design-twitter](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0355-design-twitter) |
 | [0876-middle-of-the-linked-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
