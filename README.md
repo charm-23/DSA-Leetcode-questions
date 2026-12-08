@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0018-4sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0042-trapping-rain-water) |
@@ -855,6 +856,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0141-linked-list-cycle) |
