@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0202-happy-number) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0165-compare-version-numbers) |
@@ -860,6 +862,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0234-palindrome-linked-list) |
@@ -1278,4 +1281,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/charm-23/DSA-Leetcode-questions/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
